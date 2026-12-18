@@ -1,0 +1,8 @@
+# Publishes the stand-in model on your own machine only (127.0.0.1), for running the lab
+# outside the platform:
+#   docker compose -f compose.yaml -f local.yaml up
+# then curl http://127.0.0.1:4000/v1/models, or
+#   docker compose exec assistant python3 ask.py "summarise my latest email"
+services:
+  model:
+    ports: ["127.0.0.1:4000:4000"]
